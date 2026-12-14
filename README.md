@@ -2,7 +2,7 @@
 
 # Nhat Minh Nguyen
 
-**AI & Cloud Engineer** · Hanoi, Vietnam
+**Student - Computer Science** · Hanoi, Vietnam
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nhminhh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nhminhh)
 [![Email](https://img.shields.io/badge/Email-nhatminhn649%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nhatminhn649@gmail.com)
